@@ -1,0 +1,240 @@
+[
+  {
+    "id": 1,
+    "name": "Full Body Blast",
+    "title": "A complete workout to engage every major muscle group.",
+    "category": "Featured",
+    "image": "/images/1.jpg",
+    "duration": "45 Mins",
+    "equipment": ["Dumbbells", "Bench"],
+    "focusArea": ["Full Body"],
+    "exercises": [
+      { "name": "Squats", "reps": "3 sets of 12" },
+      { "name": "Push-ups", "reps": "3 sets of 15" },
+      { "name": "Dumbbell Rows", "reps": "3 sets of 12 per arm" },
+      { "name": "Plank", "duration": "3 sets of 60s" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Beginner Yoga Flow",
+    "title": "Gentle introduction to yoga poses and breathing.",
+    "category": "Flexibility",
+    "image": "/images/2.jpg", 
+    "duration": "30 Mins",
+    "equipment": ["Yoga Mat"],
+    "focusArea": ["Full Body", "Flexibility"],
+    "exercises": [
+      { "name": "Cat-Cow Stretch", "reps": "10 rounds" },
+      { "name": "Downward-Facing Dog", "duration": "5 deep breaths" },
+      { "name": "Warrior II", "duration": "30s per side" },
+      { "name": "Child's Pose", "duration": "60s" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cardio Core Burner",
+    "title": "High-energy cardio combined with intense core work.",
+    "category": "Cardio",
+    "image": "/images/3.jpg",
+    "duration": "30 Mins",
+    "equipment": ["None"],
+    "focusArea": ["Core", "Cardio"],
+    "exercises": [
+      { "name": "Jumping Jacks", "duration": "60s" },
+      { "name": "Bicycle Crunches", "reps": "3 sets of 20" },
+      { "name": "High Knees", "duration": "60s" },
+      { "name": "Leg Raises", "reps": "3 sets of 15" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Upper Body Strength",
+    "title": "Build strength and definition in your arms, chest, and back.",
+    "category": "Strength",
+    "image": "/images/4.jpg",
+    "duration": "50 Mins",
+    "equipment": ["Dumbbells", "Pull-up Bar"],
+    "focusArea": ["Arms", "Chest", "Back"],
+    "exercises": [
+      { "name": "Bicep Curls", "reps": "3 sets of 12" },
+      { "name": "Tricep Dips", "reps": "3 sets of 15" },
+      { "name": "Pull-ups", "reps": "3 sets to failure" },
+      { "name": "Overhead Press", "reps": "3 sets of 10" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "HIIT Power Session",
+    "title": "A quick and intense workout to maximize calorie burn.",
+    "category": "Featured",
+    "image": "/images/5.jpg",
+    "duration": "20 Mins",
+    "equipment": ["None"],
+    "focusArea": ["Full Body", "Cardio"],
+    "exercises": [
+      { "name": "Burpees", "reps": "3 sets of 10" },
+      { "name": "Mountain Climbers", "duration": "45s on, 15s off" },
+      { "name": "Jump Squats", "reps": "3 sets of 15" },
+      { "name": "Sprint in Place", "duration": "45s on, 15s off" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Lower Body Focus",
+    "title": "Target your glutes, hamstrings, and quads.",
+    "category": "Strength",
+    "image": "/images/6.jpg",
+    "duration": "45 Mins",
+    "equipment": ["Dumbbells", "Resistance Band"],
+    "focusArea": ["Legs", "Glutes"],
+    "exercises": [
+      { "name": "Goblet Squats", "reps": "3 sets of 12" },
+      { "name": "Lunges", "reps": "3 sets of 10 per leg" },
+      { "name": "Glute Bridges", "reps": "3 sets of 15" },
+      { "name": "Calf Raises", "reps": "3 sets of 20" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Active Recovery",
+    "title": "Light movements and stretching to aid muscle recovery.",
+    "category": "Flexibility",
+    "image": "/images/7.jpg",
+    "duration": "25 Mins",
+    "equipment": ["Foam Roller", "Yoga Mat"],
+    "focusArea": ["Full Body", "Flexibility"],
+    "exercises": [
+      { "name": "Foam Roll Quads", "duration": "60s per leg" },
+      { "name": "Pigeon Pose", "duration": "60s per side" },
+      { "name": "Spinal Twists", "duration": "60s per side" },
+      { "name": "Light Walk", "duration": "10 mins" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Morning Energizer",
+    "title": "A quick routine to wake up your body and mind.",
+    "category": "Featured",
+    "image": "/images/8.jpg",
+    "duration": "15 Mins",
+    "equipment": ["None"],
+    "focusArea": ["Full Body"],
+    "exercises": [
+      { "name": "Torso Twists", "reps": "20 reps" },
+      { "name": "Arm Circles", "reps": "15 per direction" },
+      { "name": "Bodyweight Squats", "reps": "2 sets of 15" },
+      { "name": "Sun Salutations", "reps": "5 rounds" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Advanced Abs",
+    "title": "Challenge your core with these advanced exercises.",
+    "category": "Strength",
+    "image": "/images/9.jpg",
+    "duration": "20 Mins",
+    "equipment": ["Yoga Mat"],
+    "focusArea": ["Core"],
+    "exercises": [
+      { "name": "Hanging Leg Raises", "reps": "3 sets of 12" },
+      { "name": "Dragon Flags", "reps": "3 sets of 8" },
+      { "name": "Ab Wheel Rollouts", "reps": "3 sets of 10" },
+      { "name": "Side Plank Dips", "reps": "3 sets of 15 per side" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Steady-State Cardio",
+    "title": "A sustained cardio session to build endurance.",
+    "category": "Cardio",
+    "image": "/images/10.jpg",
+    "duration": "40 Mins",
+    "equipment": ["Treadmill or Stationary Bike"],
+    "focusArea": ["Cardio"],
+    "exercises": [
+      { "name": "Warm-up", "duration": "5 mins" },
+      { "name": "Moderate Pace Jog/Cycle", "duration": "30 mins" },
+      { "name": "Cool-down", "duration": "5 mins" }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kettlebell Flow",
+    "title": "Dynamic, full-body movements using a kettlebell.",
+    "category": "Strength",
+    "image": "/images/11.jpg",
+    "duration": "30 Mins",
+    "equipment": ["Kettlebell"],
+    "focusArea": ["Full Body"],
+    "exercises": [
+      { "name": "Kettlebell Swings", "reps": "4 sets of 15" },
+      { "name": "Goblet Squats", "reps": "3 sets of 12" },
+      { "name": "Turkish Get-ups", "reps": "3 sets of 3 per side" },
+      { "name": "Halos", "reps": "3 sets of 10 per direction" }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Power Yoga",
+    "title": "An intense and athletic style of yoga.",
+    "category": "Flexibility",
+    "image": "/images/12.jpg",
+    "duration": "50 Mins",
+    "equipment": ["Yoga Mat"],
+    "focusArea": ["Full Body", "Strength"],
+    "exercises": [
+      { "name": "Chaturanga Push-ups", "reps": "3 sets of 10" },
+      { "name": "Crow Pose", "duration": "Hold for 30s" },
+      { "name": "Handstand Practice", "duration": "5 mins" },
+      { "name": "Vinyasa Flow", "duration": "Continuous" }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Bodyweight Basics",
+    "title": "Master the fundamentals with just your body.",
+    "category": "Featured",
+    "image": "/images/13.jpg",
+    "duration": "30 Mins",
+    "equipment": ["None"],
+    "focusArea": ["Full Body"],
+    "exercises": [
+      { "name": "Air Squats", "reps": "3 sets of 20" },
+      { "name": "Incline Push-ups", "reps": "3 sets of 15" },
+      { "name": "Glute Bridges", "reps": "3 sets of 20" },
+      { "name": "Superman Holds", "reps": "3 sets of 15" }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Mindful Meditation",
+    "title": "A guided session to calm the mind and reduce stress.",
+    "category": "Flexibility",
+    "image": "/images/14.jpg",
+    "duration": "15 Mins",
+    "equipment": ["Quiet Space"],
+    "focusArea": ["Mindfulness"],
+    "exercises": [
+      { "name": "Seated Breathing", "duration": "5 mins" },
+      { "name": "Body Scan", "duration": "8 mins" },
+      { "name": "Closing Awareness", "duration": "2 mins" }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Explosive Plyometrics",
+    "title": "Develop power and speed with jumping exercises.",
+    "category": "Cardio",
+    "image": "/images/15.jpg",
+    "duration": "25 Mins",
+    "equipment": ["Box (optional)"],
+    "focusArea": ["Legs", "Cardio"],
+    "exercises": [
+      { "name": "Box Jumps", "reps": "3 sets of 10" },
+      { "name": "Broad Jumps", "reps": "3 sets of 8" },
+      { "name": "Tuck Jumps", "reps": "3 sets of 12" },
+      { "name": "Skater Hops", "reps": "3 sets of 20" }
+    ]
+  }
+]
